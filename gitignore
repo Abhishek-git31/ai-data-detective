@@ -1,0 +1,32 @@
+# secrets
+.env
+
+# databases (downloaded by data/setup.py or created by scripts/init_app.py)
+*.db
+*.sqlite
+*.sqlite3
+*.part
+data/uploads/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# editors, AI assistants and OS
+.vscode/
+.idea/
+.agents/
+.claude/
+.DS_Store
+
+# local caches and logs
+.cache/
+logs/
+
+# evaluation cache (results JSON files are kept)
+eval/results/eval_app.db
+eval/results/*_scripted_*.json
