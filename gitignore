@@ -16,11 +16,9 @@ venv/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# editors, AI assistants and OS
+# editors,OS
 .vscode/
 .idea/
-.agents/
-.claude/
 .DS_Store
 
 # local caches and logs
